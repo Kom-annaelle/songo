@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Songo Africain Traditionnel</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>SONGO</h1>
+            <p class="subtitle">Le jeu de stratégie traditionnel camerounais</p>
+        </header>
+
+        <section class="scoreboard">
+            <div class="player-score" id="score-player-1">
+                <span class="player-name">Joueur 1 (SUD)</span>
+                <span class="score-val">0</span>
+            </div>
+            <div class="game-status" id="game-status">Sélection du premier joueur...</div>
+            <div class="player-score" id="score-player-0">
+                <span class="player-name">Joueur 0 (NORD)</span>
+                <span class="score-val">0</span>
+            </div>
+        </section>
+
+        <main class="board-container">
+            <div class="songo-board" id="songo-board">
+                <div class="row row-nord" id="row-nord"></div>
+                
+                <div class="board-divider"></div>
+                
+                <div class="row row-sud" id="row-sud"></div>
+            </div>
+        </main>
+
+        <section class="controls">
+            <button id="btn-restart" class="btn">Nouvelle Partie</button>
+        </section>
+
+        <section class="history-panel">
+            <h3>Historique des coups</h3>
+            <ul id="log-list"></ul>
+        </section>
+    </div>
+
+    <script src="/jjs/songo-monolith.js"></script>
+</body>
+</html>
